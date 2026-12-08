@@ -44,7 +44,7 @@ const FALLBACK = [
     image: require('../../../assets/products/Paneer.png') },
   { id:'f3', name:'Pot Curd', qty:2,
     selectedVariant:{ label:'500 gm', price:25 },
-    image: require('../../../assets/products/Pot Curd.png') },
+    image: require('../../../assets/products/pot_curd.png') },
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
